@@ -1,5 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/revisit-studies/study/v3.0.0/src/parser/GlobalConfigSchema.json",
-  "configsList": [],
-  "configs": {}
+  "configsList": ["user-study"],
+  "tabs": [{ "label": "Tutorials" }],
+  "configs": {
+	  "user-study": {
+		  "path": "user-study/config.json",
+		  "tab": "Tutorials"
+		}
+	}
 }

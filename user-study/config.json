@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/revisit-studies/study/v3.0.0/src/parser/StudyConfigSchema.json",
+  "studyMetadata": {
+    "title": "BioStacks: User Study",
+    "version": "pilot",
+    "authors": ["Suzanne"],
+    "date": "2026-12-19",
+    "description": "Graph perception study with three between-subjects conditions",
+    "organizations": ["TU Wien"]
+  },
+  "uiConfig": {
+    "contactEmail": "your@email.com",
+    "helpTextPath": "user-study/assets/help.md",
+    "logoPath": "revisitAssets/revisitLogoSquare.svg",
+    "withProgressBar": true,
+    "autoDownloadStudy": false,
+    "withSidebar": true
+  },
+  "baseComponents": {
+    "graph-trial": {
+      "type": "react-component",
+      "path": "user-study/assets/GraphTask.tsx",
+      "nextButtonLocation": "sidebar",
+      "parameters": {
+        "taskid": "graphAnswer",
+        "studyName": "user-study",
+        "showLegend": true
+      },
+      "response": [
+        {
+          "id": "graphAnswer",
+          "prompt": "Answer the question above the graph before clicking on 'next'",
+          "location": "sidebar",
+          "type": "reactive",
+          "required": true
+        }
+      ]
+    }
+  },
+  "components": {
+    "tutorial-node": {
+      "baseComponent": "graph-trial",
+      "description": "Tutorial: what a node is",
+      "instructionLocation": "aboveStimulus",
+      "instruction": "{{lookup texts condition}}",
+      "response": [{ "id": "graphAnswer", "prompt": "This is part of the tutorial. When you have read the explanations to the graph drawing, continue to the next page.", "location": "sidebar", "type": "reactive", "required": false }],
+      "parameters": {
+        "graphId": "tutorial",
+        "clickTarget": null,
+        "highlight": { "type": "node", "id": "0" },
+        "texts": {
+          "1": "The colored dots in this graph are called nodes. One such node is highlighted as an example.",
+          "2": "The small squares in this graph are called nodes. One such node is highlighted as an example.",
+          "3": "The horizontal colored bars in this graph are called nodes. One such node is highlighted as an example."
+        }
+      }
+    },
+    "tutorial-cluster": {
+      "baseComponent": "graph-trial",
+      "description": "Tutorial: what a cluster is",
+      "instructionLocation": "aboveStimulus",
+      "instruction": "{{lookup texts condition}}",
+      "response": [{ "id": "graphAnswer", "prompt": "This is part of the tutorial. When you have read the explanations to the graph drawing, continue to the next page.", "location": "sidebar", "type": "reactive", "required": false }],
+      "parameters": {
+        "graphId": "tutorial",
+        "clickTarget": null,
+        "highlight": { "type": "cluster", "id": "cluster-1" },
+        "texts": {
+          "1": "Nodes of the same color form a cluster. The highlighted group of nodes is cluster 1.",
+          "2": "Nodes of the same color form a cluster. The highlighted group of nodes is cluster 1.",
+          "3": "Nodes of the same color form a cluster. The highlighted group of nodes is cluster 1."
+        }
+      }
+    },
+    "tutorial-layer": {
+      "baseComponent": "graph-trial",
+      "description": "Tutorial: what a layer is",
+      "instructionLocation": "aboveStimulus",
+      "instruction": "{{lookup texts condition}}",
+      "response": [{ "id": "graphAnswer", "prompt": "This is part of the tutorial. When you have read the explanations to the graph drawing, continue to the next page.", "location": "sidebar", "type": "reactive", "required": false }],
+      "parameters": {
+        "graphId": "tutorial",
+        "clickTarget": null,
+        "highlight": { "type": "layer", "id": "layer-2" },
+        "texts": {
+          "1": "Nodes belong to vertical stripes called layers. The outlined stripe here is layer 2. A cluster is confined to a layer, which means that any two nodes of the same color must belong to the same layer.",
+          "2": "Nodes belong to vertical stripes called layers. The outlined stripe here is layer 2. A cluster is confined to a layer, which means that any two nodes of the same color must belong to the same layer.",
+          "3": "Nodes belong to vertical stripes called layers. The outlined stripe here is layer 2. A cluster is confined to a layer, which means that any two nodes of the same color must belong to the same layer."
+        }
+      }
+    },
+    "tutorial-edge-same-cluster": {
+      "baseComponent": "graph-trial",
+      "description": "Tutorial: edges within a cluster",
+      "instructionLocation": "aboveStimulus",
+      "instruction": "{{lookup texts condition}}",
+      "response": [{ "id": "graphAnswer", "prompt": "This is part of the tutorial. When you have read the explanations to the graph drawing, continue to the next page.", "location": "sidebar", "type": "reactive", "required": false }],
+      "parameters": {
+        "graphId": "tutorial",
+        "clickTarget": null,
+        "highlight": { "type": "edge", "id": "10->29" },
+        "texts": {
+          "1": "Nodes are connected by edges, represented as gray lines. An edge can connect two nodes from the same cluster (= of the same color), or two nodes from different clusters. The edge highlighted here connects two nodes from cluster 1. We say that this edge is contained in cluster 1.",
+          "2": "Nodes are connected by edges, represented as gray lines. An edge can connect two nodes from the same cluster (= of the same color), or two nodes from different clusters. The edge highlighted here connects two nodes from cluster 1. We say that this edge is contained in cluster 1.",
+          "3": "Nodes are connected by edges, represented as gray lines. An edge can connect two nodes from the same cluster (= of the same color), or two nodes from differente clusters. When it connects two nodes of the same color (i.e. of the same cluster) like the edge highlighted here, it is drawn as a vertical line with each end on one of the nodes. We say that this edge is contained in cluster 1 because it connects two nodes of cluster 1."
+        }
+      }
+    },
+    "tutorial-edge-same-layer": {
+      "baseComponent": "graph-trial",
+      "description": "Tutorial: edges within a layer",
+      "instructionLocation": "aboveStimulus",
+      "instruction": "{{lookup texts condition}}",
+      "response": [{ "id": "graphAnswer", "prompt": "This is part of the tutorial. When you have read the explanations to the graph drawing, continue to the next page. The next three pages are practice questions.", "location": "sidebar", "type": "reactive", "required": false }],
+      "parameters": {
+        "graphId": "tutorial",
+        "clickTarget": null,
+        "highlight": { "type": "edge", "id": "0->6" },
+        "texts": {
+          "1": "An edge can also connect two nodes of different colors, like the one highlighted here, which connects a node from cluster 1 with a node from cluster 3. Both nodes belong to layer 2 so we say that the highlighted edge is contained in layer 2. Questions will ask you to count or compare such edges.",
+          "2": "An edge can also connect two nodes of different colors, like the one highlighted here, which connects a node from cluster 1 with a node from cluster 3. Both nodes belong to layer 2 so we say that the highlighted edge is contained in layer 2. Questions will ask you to count or compare such edges.",
+          "3": "An edge can also connect two nodes of different colors, like the one highlighted here, which connects a node from cluster 1 with a node from cluster 3. Both nodes belong to layer 2 so we say that the highlighted edge is contained in layer 2. Questions will ask you to count or compare such edges."
+        }
+      }
+    },
+    "practice-trial-Qa": {
+      "baseComponent": "graph-trial",
+      "description": "One practice question with feedback",
+      "parameters": {
+        "graphId": "tutorial",
+        "question": "Qa",
+        "feedback": true
+      }
+    },
+    "practice-trial-Qb": {
+      "baseComponent": "graph-trial",
+      "description": "One practice question with feedback",
+      "parameters": {
+        "graphId": "tutorial",
+        "question": "Qb",
+        "feedback": true
+      }
+    },
+    "practice-trial-Qc": {
+      "baseComponent": "graph-trial",
+      "description": "One practice question with feedback",
+      "parameters": {
+        "graphId": "tutorial",
+        "question": "Qc",
+        "feedback": true
+      }
+    }
+  },
+  "factors": {
+    "condition": ["1", "2", "3"],
+    "question": { "values": ["Qa", "Qb", "Qc"], "order": "random", "numSamples": 3 },
+    "smallGraphs": ["g01", "g02", "g03", "g04", "g05", "g06", "g07", "g08", "g09", "g10"],
+    "largeGraphs": ["l01", "l02", "l03", "l04", "l05", "l06", "l07", "l08", "l09", "l10"],
+    "smallSample": { "action": "sample", "factors": ["smallGraphs"], "numSamples": 3, "samplingStrategy": "withoutReplacement" },
+    "largeSample": { "action": "sample", "factors": ["largeGraphs"], "numSamples": 3, "samplingStrategy": "withoutReplacement" },
+    "smallTrials": { "action": "zip", "factors": ["question", "smallSample"], "as": ["question", "graphId"] },
+    "largeTrials": { "action": "zip", "factors": ["question", "largeSample"], "as": ["question", "graphId"] },
+    "allTrials": { "action": "concat", "factors": ["smallTrials", "largeTrials"] }
+  },
+  "betweenSubjects": ["condition"],
+  "sequence": {
+    "order": "fixed",
+    "components": [
+      "tutorial-node",
+      "tutorial-cluster",
+      "tutorial-layer",
+      "tutorial-edge-same-cluster",
+      "tutorial-edge-same-layer",
+      "practice-trial-Qa",
+      "practice-trial-Qb",
+      "practice-trial-Qc",
+      {
+        "type": "factor",
+        "id": "mainTrials",
+        "factor": "allTrials",
+        "components": "graph-trial"
+      }
+    ]
+  }
+}

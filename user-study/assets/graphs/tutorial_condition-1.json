@@ -1,0 +1,745 @@
+{
+  "width": 2.09,
+  "height": 1.18,
+  "minX": -1.03,
+  "minY": -0.59,
+  "style": {
+    "edgeColor": "#000000",
+    "edgeOpacity": 0.5,
+    "edgeStrokeWidth": 0.00244,
+    "nodeStrokeWidth": 0.00305,
+    "layerFill": "#f4f4f4",
+    "layerFillOpacity": 0.5,
+    "layerStroke": "#cccccc",
+    "layerStrokeWidth": 0.00183,
+    "layerRx": 0.03946399680919606,
+    "layerFontSize": 0.04883,
+    "layerLabelOffset": 0.0364,
+    "clusterFillOpacity": 0,
+    "clusterStrokeWidth": 0
+  },
+  "nodes": [
+    {
+      "id": "0",
+      "x": -0.14,
+      "y": -0.23,
+      "color": "#d62728",
+      "r": 0.00861
+    },
+    {
+      "id": "1",
+      "x": 0.69,
+      "y": -0.21,
+      "color": "#9467bd",
+      "r": 0.00861
+    },
+    {
+      "id": "2",
+      "x": -0.88,
+      "y": 0.52,
+      "color": "#ff7f0e",
+      "r": 0.00861
+    },
+    {
+      "id": "3",
+      "x": -0.63,
+      "y": 0.25,
+      "color": "#ff7f0e",
+      "r": 0.00861
+    },
+    {
+      "id": "4",
+      "x": 0.29,
+      "y": -0.3,
+      "color": "#d62728",
+      "r": 0.00861
+    },
+    {
+      "id": "5",
+      "x": -0.64,
+      "y": -0.2,
+      "color": "#17becf",
+      "r": 0.00861
+    },
+    {
+      "id": "6",
+      "x": -0.11,
+      "y": 0.12,
+      "color": "#2ca02c",
+      "r": 0.00861
+    },
+    {
+      "id": "7",
+      "x": -0.81,
+      "y": 0.4,
+      "color": "#ff7f0e",
+      "r": 0.00861
+    },
+    {
+      "id": "8",
+      "x": -0.25,
+      "y": 0.35,
+      "color": "#2ca02c",
+      "r": 0.00861
+    },
+    {
+      "id": "9",
+      "x": 0.25,
+      "y": 0.15,
+      "color": "#2ca02c",
+      "r": 0.00861
+    },
+    {
+      "id": "10",
+      "x": 0.18,
+      "y": -0.26,
+      "color": "#d62728",
+      "r": 0.00861
+    },
+    {
+      "id": "11",
+      "x": 0.57,
+      "y": -0.38,
+      "color": "#9467bd",
+      "r": 0.00861
+    },
+    {
+      "id": "12",
+      "x": 0.97,
+      "y": -0.14,
+      "color": "#bcbd22",
+      "r": 0.00861
+    },
+    {
+      "id": "13",
+      "x": -0.7,
+      "y": 0.46,
+      "color": "#ff7f0e",
+      "r": 0.00861
+    },
+    {
+      "id": "14",
+      "x": 0.99,
+      "y": -0.02,
+      "color": "#bcbd22",
+      "r": 0.00861
+    },
+    {
+      "id": "15",
+      "x": -0.76,
+      "y": 0.01,
+      "color": "#17becf",
+      "r": 0.00861
+    },
+    {
+      "id": "16",
+      "x": 0.76,
+      "y": -0.43,
+      "color": "#9467bd",
+      "r": 0.00861
+    },
+    {
+      "id": "17",
+      "x": 0.77,
+      "y": 0.15,
+      "color": "#bcbd22",
+      "r": 0.00861
+    },
+    {
+      "id": "18",
+      "x": -0.97,
+      "y": 0.48,
+      "color": "#ff7f0e",
+      "r": 0.00861
+    },
+    {
+      "id": "19",
+      "x": -0.57,
+      "y": -0.35,
+      "color": "#17becf",
+      "r": 0.00861
+    },
+    {
+      "id": "20",
+      "x": -0.0,
+      "y": 0.29,
+      "color": "#2ca02c",
+      "r": 0.00861
+    },
+    {
+      "id": "21",
+      "x": -0.87,
+      "y": -0.08,
+      "color": "#17becf",
+      "r": 0.00861
+    },
+    {
+      "id": "22",
+      "x": 0.83,
+      "y": -0.3,
+      "color": "#9467bd",
+      "r": 0.00861
+    },
+    {
+      "id": "23",
+      "x": 0.13,
+      "y": -0.4,
+      "color": "#d62728",
+      "r": 0.00861
+    },
+    {
+      "id": "24",
+      "x": -0.79,
+      "y": -0.3,
+      "color": "#17becf",
+      "r": 0.00861
+    },
+    {
+      "id": "25",
+      "x": 1.0,
+      "y": 0.17,
+      "color": "#bcbd22",
+      "r": 0.00861
+    },
+    {
+      "id": "26",
+      "x": 0.64,
+      "y": 0.06,
+      "color": "#bcbd22",
+      "r": 0.00861
+    },
+    {
+      "id": "27",
+      "x": -0.89,
+      "y": 0.28,
+      "color": "#ff7f0e",
+      "r": 0.00861
+    },
+    {
+      "id": "28",
+      "x": 0.85,
+      "y": 0.03,
+      "color": "#bcbd22",
+      "r": 0.00861
+    },
+    {
+      "id": "29",
+      "x": 0.09,
+      "y": -0.11,
+      "color": "#d62728",
+      "r": 0.00861
+    }
+  ],
+  "edges": [
+    {
+      "source": "0",
+      "target": "5"
+    },
+    {
+      "source": "0",
+      "target": "29"
+    },
+    {
+      "source": "0",
+      "target": "23"
+    },
+    {
+      "source": "1",
+      "target": "11"
+    },
+    {
+      "source": "1",
+      "target": "12"
+    },
+    {
+      "source": "1",
+      "target": "28"
+    },
+    {
+      "source": "2",
+      "target": "13"
+    },
+    {
+      "source": "2",
+      "target": "7"
+    },
+    {
+      "source": "2",
+      "target": "18"
+    },
+    {
+      "source": "2",
+      "target": "27"
+    },
+    {
+      "source": "3",
+      "target": "7"
+    },
+    {
+      "source": "4",
+      "target": "29"
+    },
+    {
+      "source": "4",
+      "target": "10"
+    },
+    {
+      "source": "4",
+      "target": "11"
+    },
+    {
+      "source": "1",
+      "target": "22"
+    },
+    {
+      "source": "5",
+      "target": "15"
+    },
+    {
+      "source": "5",
+      "target": "19"
+    },
+    {
+      "source": "5",
+      "target": "21"
+    },
+    {
+      "source": "6",
+      "target": "9"
+    },
+    {
+      "source": "3",
+      "target": "6"
+    },
+    {
+      "source": "6",
+      "target": "20"
+    },
+    {
+      "source": "7",
+      "target": "13"
+    },
+    {
+      "source": "7",
+      "target": "27"
+    },
+    {
+      "source": "6",
+      "target": "8"
+    },
+    {
+      "source": "0",
+      "target": "10"
+    },
+    {
+      "source": "8",
+      "target": "20"
+    },
+    {
+      "source": "9",
+      "target": "20"
+    },
+    {
+      "source": "9",
+      "target": "29"
+    },
+    {
+      "source": "10",
+      "target": "23"
+    },
+    {
+      "source": "10",
+      "target": "29"
+    },
+    {
+      "source": "6",
+      "target": "29"
+    },
+    {
+      "source": "11",
+      "target": "16"
+    },
+    {
+      "source": "11",
+      "target": "22"
+    },
+    {
+      "source": "12",
+      "target": "14"
+    },
+    {
+      "source": "12",
+      "target": "28"
+    },
+    {
+      "source": "13",
+      "target": "18"
+    },
+    {
+      "source": "14",
+      "target": "17"
+    },
+    {
+      "source": "14",
+      "target": "22"
+    },
+    {
+      "source": "14",
+      "target": "25"
+    },
+    {
+      "source": "1",
+      "target": "16"
+    },
+    {
+      "source": "5",
+      "target": "24"
+    },
+    {
+      "source": "16",
+      "target": "22"
+    },
+    {
+      "source": "17",
+      "target": "25"
+    },
+    {
+      "source": "17",
+      "target": "28"
+    },
+    {
+      "source": "18",
+      "target": "27"
+    },
+    {
+      "source": "15",
+      "target": "21"
+    },
+    {
+      "source": "19",
+      "target": "24"
+    },
+    {
+      "source": "21",
+      "target": "24"
+    },
+    {
+      "source": "21",
+      "target": "27"
+    },
+    {
+      "source": "0",
+      "target": "6"
+    },
+    {
+      "source": "17",
+      "target": "26"
+    },
+    {
+      "source": "25",
+      "target": "28"
+    },
+    {
+      "source": "26",
+      "target": "28"
+    },
+    {
+      "source": "9",
+      "target": "17"
+    },
+    {
+      "source": "3",
+      "target": "15"
+    },
+    {
+      "source": "8",
+      "target": "13"
+    },
+    {
+      "source": "11",
+      "target": "23"
+    },
+    {
+      "source": "3",
+      "target": "13"
+    },
+    {
+      "source": "0",
+      "target": "19"
+    },
+    {
+      "source": "1",
+      "target": "10"
+    },
+    {
+      "source": "3",
+      "target": "27"
+    },
+    {
+      "source": "9",
+      "target": "26"
+    },
+    {
+      "source": "1",
+      "target": "26"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "cluster-1",
+      "label": "Cluster 1",
+      "color": "#d62728",
+      "members": [
+        "0",
+        "4",
+        "10",
+        "23",
+        "29"
+      ]
+    },
+    {
+      "id": "cluster-2",
+      "label": "Cluster 2",
+      "color": "#ff7f0e",
+      "members": [
+        "2",
+        "3",
+        "7",
+        "13",
+        "18",
+        "27"
+      ]
+    },
+    {
+      "id": "cluster-3",
+      "label": "Cluster 3",
+      "color": "#2ca02c",
+      "members": [
+        "6",
+        "8",
+        "9",
+        "20"
+      ]
+    },
+    {
+      "id": "cluster-4",
+      "label": "Cluster 4",
+      "color": "#9467bd",
+      "members": [
+        "1",
+        "11",
+        "16",
+        "22"
+      ]
+    },
+    {
+      "id": "cluster-5",
+      "label": "Cluster 5",
+      "color": "#17becf",
+      "members": [
+        "5",
+        "15",
+        "19",
+        "21",
+        "24"
+      ]
+    },
+    {
+      "id": "cluster-6",
+      "label": "Cluster 6",
+      "color": "#bcbd22",
+      "members": [
+        "12",
+        "14",
+        "17",
+        "25",
+        "26",
+        "28"
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer-2",
+      "label": "Layer 2",
+      "x": -0.28,
+      "y": -0.48,
+      "width": 0.61,
+      "height": 1.05
+    },
+    {
+      "id": "layer-3",
+      "label": "Layer 3",
+      "x": 0.53,
+      "y": -0.48,
+      "width": 0.5,
+      "height": 1.05
+    },
+    {
+      "id": "layer-1",
+      "label": "Layer 1",
+      "x": -1.01,
+      "y": -0.48,
+      "width": 0.48,
+      "height": 1.05
+    }
+  ],
+  "meta": {
+    "answers": {
+      "Qa": "cluster-2",
+      "Qc": "layer-3",
+      "Qb": 2
+    },
+    "answersAll": {
+      "Qa": [
+        "cluster-2"
+      ],
+      "Qc": [
+        "layer-3"
+      ]
+    },
+    "nodeLayers": {
+      "0": 2,
+      "4": 2,
+      "6": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "20": 2,
+      "23": 2,
+      "29": 2,
+      "1": 3,
+      "11": 3,
+      "12": 3,
+      "14": 3,
+      "16": 3,
+      "17": 3,
+      "22": 3,
+      "25": 3,
+      "26": 3,
+      "28": 3,
+      "2": 1,
+      "3": 1,
+      "5": 1,
+      "7": 1,
+      "13": 1,
+      "15": 1,
+      "18": 1,
+      "19": 1,
+      "21": 1,
+      "24": 1,
+      "27": 1
+    },
+    "highlightNode": "6",
+    "feedback": {
+      "Qa": [
+        {
+          "type": "cluster",
+          "id": "cluster-2"
+        },
+        {
+          "type": "edge",
+          "id": "2->13",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "2->7",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "2->18",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "2->27",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "3->7",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "7->13",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "7->27",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "13->18",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "18->27",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "3->13",
+          "halo": "#ff7f0e"
+        },
+        {
+          "type": "edge",
+          "id": "3->27",
+          "halo": "#ff7f0e"
+        }
+      ],
+      "Qb": [
+        {
+          "type": "edge",
+          "id": "3->6",
+          "color": "#ff7f0e"
+        },
+        {
+          "type": "cluster",
+          "id": "cluster-2"
+        },
+        {
+          "type": "edge",
+          "id": "6->29",
+          "color": "#d62728"
+        },
+        {
+          "type": "cluster",
+          "id": "cluster-1"
+        },
+        {
+          "type": "edge",
+          "id": "0->6",
+          "color": "#d62728"
+        }
+      ],
+      "Qc": [
+        {
+          "type": "layer",
+          "id": "layer-3"
+        },
+        {
+          "type": "edge",
+          "id": "1->12"
+        },
+        {
+          "type": "edge",
+          "id": "1->28"
+        },
+        {
+          "type": "edge",
+          "id": "14->22"
+        },
+        {
+          "type": "edge",
+          "id": "1->26"
+        }
+      ]
+    }
+  }
+}
