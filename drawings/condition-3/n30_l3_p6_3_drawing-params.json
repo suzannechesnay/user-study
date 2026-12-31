@@ -1,0 +1,57 @@
+{
+  "geometry": {
+    "node_half": 0.5,
+    "node_vsep": 0.15,
+    "cluster_vsep": 0.25,
+    "layer_hsep": 2.5,
+    "arc_reach_scale": 0.9,
+    "arc_min_gap": 0.0,
+    "layer_band_pad_above": 0.24,
+    "layer_band_pad_below": 0.24
+  },
+  "style": {
+    "node_lw": 3.0,
+    "edge_lw": 1.2,
+    "intra_cluster_edge_lw": 2.0,
+    "label_fs": 8,
+    "layer_label_fs": 16,
+    "cluster_label_fs": 7,
+    "title_fs": 12,
+    "node_label_pad": 0.12,
+    "node_label_outline_width": 3,
+    "cluster_box_pad_above": 0.15,
+    "cluster_box_pad_below": 0.15,
+    "cluster_box_pad_x": 0.15,
+    "cluster_label_pad": 0.06,
+    "layer_box_gap": 0.15
+  },
+  "colors": {
+    "node_color": "#222222",
+    "color_nodes_by_cluster": true,
+    "dummy_node_color": "#505050",
+    "edge_color": "#505050",
+    "intra_cluster_edge_color": "#505050",
+    "bg_color": "#ffffff",
+    "cluster_cmap": "tab10",
+    "cluster_cmap_discrete": true,
+    "cluster_box_fill": true,
+    "cluster_box_alpha": 0.08,
+    "cluster_box_edge_lw": 0,
+    "cluster_box_edge_color": "#aaaaaa",
+    "cluster_box_linestyle": "-",
+    "node_label_outline_color": "#ffffff"
+  },
+  "drawing": {
+    "show_node_labels": false,
+    "show_layer_labels": true,
+    "show_cluster_boxes": false,
+    "hide_dummy_clusters": true,
+    "minimize_wiggle": false,
+    "invert_y": false,
+    "title": null,
+    "figsize": null
+  },
+  "output": {
+    "dpi": 600
+  }
+}
